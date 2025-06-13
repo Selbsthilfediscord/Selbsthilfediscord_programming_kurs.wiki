@@ -4,7 +4,7 @@
 > Hier werde ich Nützliche Websites, Bilder, Texte und Andere Nützliche Informationen <br>
 > für die Website reinpacken.
 
-|Nutzen|Link|
+| Nützlich für | Link |
 |:---:|:---:|
 |Roadmaps|[roadmap.sh](https://roadmap.sh/)|
 |Github Markdown|[Schnellstart zum Schreiben auf GitHub](https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)|
