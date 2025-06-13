@@ -1,8 +1,8 @@
-# Willkommen zu zum Website Wiki! :dragon_face: :dragon_face:
+# Willkommen zu zum Website Wiki! 
 
 > [!NOTE]
 > Hier werde ich Nützliche Websites, Bilder, Texte und Andere Nützliche Informationen <br>
-> für die Website reinpacken.
+> für die Website reinpacken. :dragon_face: :dragon_face:
 
 | Nützlich für | Link |
 |:---:|:---:|
